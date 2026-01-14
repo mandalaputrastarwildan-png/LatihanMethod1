@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LatihanMethod1", "LatihanMethod1\LatihanMethod1.csproj", "{C5DC2AAE-EA37-4A82-A087-77E6BA8D5866}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5DC2AAE-EA37-4A82-A087-77E6BA8D5866}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5DC2AAE-EA37-4A82-A087-77E6BA8D5866}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5DC2AAE-EA37-4A82-A087-77E6BA8D5866}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5DC2AAE-EA37-4A82-A087-77E6BA8D5866}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F91533E3-2FAE-4C76-8516-5A9DE4223D66}
+	EndGlobalSection
+EndGlobal
